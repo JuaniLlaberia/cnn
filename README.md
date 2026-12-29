@@ -2,7 +2,7 @@
 
 Image classification on Fashion-MNIST with PyTorch, going from a simple MLP to a residual CNN.
 
-> **Status: old project.** I made this around 2024 while learning CNNs in PyTorch. I cleaned up the code to publish it here, but I'm not actively working on it.
+> **Status:** Learning exercise. I first studied this in 2024 and rebuilt it in December 2026 to refresh my PyTorch fundamentals. Kept simple on purpose.
 
 ## Technologies
 
